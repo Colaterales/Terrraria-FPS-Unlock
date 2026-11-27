@@ -2,7 +2,7 @@
 
 # English
 ## About This Mod
-**Terraria FPS Unlock** is a custom launcher and runtime patcher for **Terraria 1.4.6.1** powered by **Harmony**. It lets you uncap or customize the game's frame rate on high-refresh-rate monitors while keeping the internal 60-tick simulation loop intact so physics, AI, and gameplay speed remain normal. It also adds movement and cursor interpolation for smoother visuals at higher FPS (with some visual elements still being refined).
+**Terraria FPS Unlock** is a custom launcher and runtime patcher for **Terraria 1.4.6.1** powered by **Harmony**. It lets you uncap or customize the game's frame rate on high-refresh-rate monitors while keeping the internal 60-tick simulation loop intact so physics, AI, and gameplay speed remain normal. It also adds movement interpolation for smoother visuals at higher FPS.
 
 ## Requirements & Compatibility
 - **Game Version:** Built and tested for **Terraria 1.4.6.1** (latest Steam version).
@@ -18,7 +18,7 @@
 
 # Español
 ## Qué Hace Este Mod
-**Terraria FPS Unlock** es un lanzador y *patcher* en tiempo de ejecución para **Terraria 1.4.6.1** basado en **Harmony**. Permite desbloquear o limitar los FPS en monitores de alta tasa de refresco manteniendo intacto el bucle interno de 60 ticks para que la física, la IA y la velocidad del juego no se alteren. También añade interpolación de movimiento y cursor para mayor fluidez a altos FPS (con algunos detalles visuales aún por pulir).
+**Terraria FPS Unlock** es un launcher y *patcher* en tiempo de ejecución para **Terraria 1.4.6.1** basado en **Harmony**. Permite desbloquear o limitar los FPS en monitores de alta tasa de refresco manteniendo intacto el bucle interno de 60 ticks para que la física, la IA y la velocidad del juego no se alteren. También añade interpolación de movimiento para mayor fluidez a altos FPS.
 
 ## Requisitos y Compatibilidad
 - **Versión del juego:** Desarrollado y probado para **Terraria 1.4.6.1** (última versión de Steam).

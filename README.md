@@ -1,6 +1,6 @@
 # Terrraria-FPS-Unlock
 
-#English
+# English
 ## Requirements & Compatibility
 - **Game Version:** Built and tested for **Terraria 1.4.6.1** (latest Steam version).
 - **Steam Client:** **Steam must be open and running** in the background before launching `TerrariaFpsUnlock.exe` for the game to start properly.
@@ -12,7 +12,7 @@
 3. Run `TerrariaFpsUnlock.exe`, select your desired FPS mode, and launch the game.
 
 
-#Español
+# Español
 ## Requisitos y Compatibilidad
 - **Versión del juego:** Desarrollado y probado para **Terraria 1.4.6.1** (última versión de Steam).
 - **Cliente de Steam:** **Steam debe estar abierto y ejecutándose** en segundo plano antes de abrir `TerrariaFpsUnlock.exe` para que el juego inicie correctamente.
